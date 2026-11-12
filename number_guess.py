@@ -16,4 +16,5 @@ while True:
         print("Your won")
         break
     else:
-        print("Invalid number")
+        print("Invalid number ")
+# just for checking 
